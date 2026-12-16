@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> **Archived. This project now lives in [Luen/Arduino-MKR-NB-1500](https://github.com/Luen/Arduino-MKR-NB-1500).**
+>
+> This repo held a Next.js front-end idea for the Crystal Creek station. The live dashboard is now Grafana, in [`server/`](https://github.com/Luen/Arduino-MKR-NB-1500/tree/main/server).
+> The original content is kept below for reference.
+
+---
+
 This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
 ## Getting Started
